@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "Coldcity.aternos.me:28899",
+    "port": 28899,
     "version": "",
     "try-creative": false
   },
